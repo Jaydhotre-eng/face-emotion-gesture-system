@@ -1,0 +1,11 @@
+name: mood-mirror
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - opencv-python>=4.8,<5
+      - numpy>=1.26,<3
+      - Pillow>=9.0,<12
+      - mediapipe==0.10.14
